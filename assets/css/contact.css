@@ -1,0 +1,198 @@
+body {
+    background-color: rgb(100, 95, 95);
+    background-image: url(https://www.shutterstock.com/image-vector/trendy-halftone-collage-problem-solving-600nw-2610919851.jpg);
+
+}
+
+header {
+    display: flex;
+    justify-content: space-around;
+    background-color: rgb(22, 22, 22);
+    margin: 0%;
+
+}
+
+.img {
+    width: 200px;
+    height: 150px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+ul {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+    color: rgb(244, 238, 238);
+    text-decoration: none;
+    padding: 0;
+    font-size: 40px;
+
+}
+
+.menu a {
+
+    width: 30px;
+    height: 30px;
+    background-color: rgb(247, 247, 243);
+    border: 5px solid firebrick;
+    border-radius: 10px;
+    font-weight: bold;
+    color: black;
+    cursor: pointer;
+    text-decoration: underline;
+
+}
+
+.menu a:hover {
+    background-color: rgb(214, 145, 34);
+
+}
+
+.menu a img {
+    display: flex;
+    align-items: center;
+    width: 3px;
+    height: 3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.form {
+    text-align: center;
+    border: thick double rgb(6, 15, 6);
+    width: 400px;
+    height: auto;
+
+}
+
+.mise {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px;
+    color: rgb(227, 225, 232);
+
+
+}
+
+
+h1 {
+    color: #030201;
+    background: -webkit-linear-gradient(#032310, #0dcfbc);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    animation: pulse 3s linear infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: translateX(0px);
+    }
+
+    50% {
+        transform: translateX(10px);
+    }
+
+    100% {
+        transform: translateX(0px);
+    }
+}
+
+.input {
+    width: 200px;
+    height: 40px;
+}
+
+input[type=text] {
+    width: 200px;
+    height: 40px;
+
+}
+
+input[type=submit] {
+    width: 300px;
+    height: 50px;
+
+}
+
+.form {
+    font-size: 20px;
+    color: #29099c
+}
+
+
+
+
+.coordonnées {
+    text-align: center;
+    color: #030201;
+    background-color: aliceblue;
+    
+}
+
+
+
+
+
+.fin {
+    display: flex;
+    justify-content: center;
+    margin: 2%;
+    align-items: flex-end;
+
+
+}
+
+.fin img {
+
+    width: 40px;
+    height: 40px;
+    text-align: center;
+}
+
+.fin p {
+    color: rgb(226, 229, 227);
+    background-color: rgb(10, 11, 11);
+    font-weight: bold;
+    text-align: center;
+}
+
+@media screen and (max-width:768px) {
+    .title {
+        flex-direction: column;
+    }
+
+    .article-container {
+        flex-direction: column;
+
+    }
+
+   
+}
+
+@media screen and (max-width:990px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    header nav ul {
+
+        flex-direction: column;
+        text-align: center;
+
+    }
+}
+
